@@ -27,3 +27,19 @@ class BlockPinnedError(HybridKVError):
 
 class QuotaExceededError(HybridKVError):
     """Tenant quota would be exceeded by this allocation."""
+
+
+class BackpressureError(HybridKVError):
+    """Bounded transfer queue is full; retry later."""
+
+
+class TransferError(HybridKVError):
+    """A data movement operation failed."""
+
+
+class CorruptionError(HybridKVError):
+    """Stored data failed integrity verification."""
+
+
+class DeviceLostError(HybridKVError):
+    """Accelerator context is unusable; reinitialize the store."""

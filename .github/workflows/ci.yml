@@ -41,6 +41,12 @@ jobs:
       - name: Tests
         run: pytest -q
 
+      - name: Demo smoke test
+        run: python -m hybrid_kv demo --blocks 12 --gpu-blocks 2 --cpu-blocks 4 --nvme-blocks 2 --block-size 256
+
+      - name: Benchmark smoke test
+        run: python benchmarks/bench.py --quick
+
   secret-scan:
     name: secret scan
     runs-on: ubuntu-latest

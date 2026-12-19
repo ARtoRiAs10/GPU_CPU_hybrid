@@ -50,6 +50,14 @@ class BlockKey:
     block_id: int
 
 
+@dataclass(frozen=True, order=True)
+class BlockHandle:
+    """Generation-safe reference to a stored block."""
+
+    key: BlockKey
+    generation: int
+
+
 @dataclass
 class Block:
     """Metadata for one resident block."""

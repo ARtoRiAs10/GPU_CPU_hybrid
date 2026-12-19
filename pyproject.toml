@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "hybrid-kv"
-version = "0.1.0"
+version = "0.2.0"
 description = "Hybrid GPU/CPU tiered KV-cache storage for LLM inference"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -30,6 +30,12 @@ dev = [
     "pytest-cov>=5.0",
     "ruff>=0.6",
 ]
+cuda = [
+    "torch>=2.0",
+]
+
+[project.scripts]
+hybrid-kv = "hybrid_kv.cli:main"
 
 [project.urls]
 Homepage = "https://github.com/ARtoRiAs10/GPU_CPU_hybrid"
