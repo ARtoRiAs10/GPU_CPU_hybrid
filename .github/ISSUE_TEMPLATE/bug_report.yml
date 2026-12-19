@@ -1,0 +1,33 @@
+name: Bug report
+description: Report incorrect behavior or a crash
+title: "bug: "
+labels: ["bug", "triage"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What happened and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction
+      description: Code or commands to reproduce. Do not include secrets or private KV data.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python, CUDA/driver, GPU model, project version/commit.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs/metrics
+      description: Redact tokens, prompts, and tenant data.
+    validations:
+      required: false
