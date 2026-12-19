@@ -67,9 +67,9 @@ from hybrid_kv import BlockKey, KVBlockStore, StoreConfig, Tier
 
 B = 4096
 config = StoreConfig(
-    gpu_bytes=8 * B,          # hot GPU blocks
-    cpu_bytes=32 * B,         # warm CPU blocks
-    nvme_bytes=64 * B,        # optional cold tier
+    gpu_bytes=8 * B,  # hot GPU blocks
+    cpu_bytes=32 * B,  # warm CPU blocks
+    nvme_bytes=64 * B,  # optional cold tier
     block_size_bytes=B,
     policy="lru",
     quotas={"tenant-a": 16 * B},
